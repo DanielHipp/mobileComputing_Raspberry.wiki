@@ -34,3 +34,8 @@ Another comparable product is the Eurolite ESN \ref{esn}. There is also just one
 @misc{ledtebe, author = "ACT GmbH", title = "Laufschrift Serie TEBE"}
 @misc{ledproline, author = "ACT GmbH", title = "Laufschrift Serie Proline"}
 @misc{esn, author = "eurolite" ,  title = "ESN 7x80 5mm LED-Laufschrift"}
+
+@misc{ledlibrary,
+  title = {{Adafruit Python LED Backpack}},
+  note  = "\url{https://github.com/adafruit/Adafruit_Python_LED_Backpack}",
+}
